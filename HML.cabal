@@ -1,0 +1,31 @@
+cabal-version:      3.8
+name:               HML
+version:            0.1.0.0
+license:            BSD-3-Clause
+author:             You
+maintainer:         you@example.com
+build-type:         Simple
+
+executable HML
+  main-is:          Main.hs
+  hs-source-dirs:   app
+
+  default-language: Haskell2010
+
+  ghc-options:
+    -Wall
+    -Wcompat
+    -Widentities
+    -Wincomplete-record-updates
+    -Wincomplete-uni-patterns
+    -Wmissing-export-lists
+    -Wmissing-home-modules
+    -Wpartial-fields
+    -Wredundant-constraints
+
+  build-depends:
+    base >=4.16 && <4.21,
+    directory,
+    bytestring,
+    cryptonite,
+    memory
